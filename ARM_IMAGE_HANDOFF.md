@@ -32,4 +32,8 @@ For Slurm:
 REGISTRY=registry.example.com/namespace/swe-gym sbatch scripts/sbatch_build_push.sh swe_gym_instance_ids.txt 8
 ```
 
+## Verification Before Push
+
+This SWE-Gym build wrapper does not currently have an integrated gold-patch verification gate before pushing to the registry. The command above builds and pushes successfully built images; use the failed-instance lists below to filter known failures or add a separate validation pass before publishing a final registry.
+
 Failed-instance lists are under `handoff/failed_instances/`.
