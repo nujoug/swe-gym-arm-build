@@ -1,0 +1,31 @@
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local secrets
+.env
+.venv/
+venv/
+env/
+
+# Local ARM image build outputs
+logs/
+slurm_logs/
+build_push_state*.json
+build_state*.json
+test_state.json
+gold.validate-gold.json
+validated_passed.txt
+*.jsonl
+*.tar
+*.tar.gz
+
+# Build / packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# OS/editor junk
+.DS_Store
+.vscode/
